@@ -1,16 +1,3 @@
-# Smart OCR Scanner
-
-A Flutter OCR assignment app that scans payment cards and bank passbook documents offline. The app uses Google ML Kit text recognition to read text from an image, then applies local Dart parsers to extract the important fields.
-
-## What This App Does
-
-The project has two scanner flows:
-
-- **Card scanner**: extracts card number, expiry date, and card holder name.
-- **Passbook scanner**: extracts account holder name, account number, and IFSC code.
-
-For the passbook flow, the user can capture a bank document with the camera or upload an image from the gallery. After scanning, the app displays the document preview, the extracted bank details, and an expandable raw OCR text section for debugging.
-
 ## Tested Working Screenshot
 
 The passbook scanner has been tested successfully. In this tested result, the app extracted:
